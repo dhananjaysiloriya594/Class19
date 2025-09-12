@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class12-Scripting Language</title>
+    <script src="/script.js"></script>
+</head>
+
+<body>
+  <p id="mypara">Click me</p>
+  <button id="removeBtn">Remove Event</button>
+
+  <script>
+    const mypara = document.getElementById("mypara");
+    const removeBtn = document.getElementById("removeBtn");
+
+    function showMessage() {
+      console.log("we are going to learn event listener");
+    }
+
+    mypara.addEventListener("click", showMessage);
+
+    removeBtn.addEventListener("click", function() {
+      mypara.removeEventListener("click", showMessage);
+      console.log("event is removed");
+    });
+  </script>
+</body>
+
+
+</html>
